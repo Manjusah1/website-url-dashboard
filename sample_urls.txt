@@ -1,0 +1,9 @@
+https://site.com/product/iphone15
+
+https://site.com/login
+
+https://site.com/blog?page=3
+
+https://site.com/tag/javascript
+
+https://site.com/article/how-to-learn-css
